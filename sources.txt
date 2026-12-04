@@ -31,8 +31,6 @@ https://raw.githubusercontent.com/2scraper/rakuten-scraper/main/requirements-sel
 https://raw.githubusercontent.com/2scraper/rakuten-scraper/main/requirements.txt
 https://raw.githubusercontent.com/2scraper/zimmo-scraper/main/requirements-playwright.txt
 https://raw.githubusercontent.com/2scraper/zimmo-scraper/main/requirements-puppeteer.txt
-https://raw.githubusercontent.com/2scraper/zimmo-scraper/main/requirements-selenium.txt
-https://raw.githubusercontent.com/2scraper/zimmo-scraper/main/requirements.txt
 https://raw.githubusercontent.com/3inker/v2ray-subscription/main/sources.txt
 https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt
 https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt
@@ -70,6 +68,7 @@ https://raw.githubusercontent.com/A-Masoumiyan/PersianSocks/main/windows/assets/
 https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/http.txt
 https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks4.txt
 https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt
+https://raw.githubusercontent.com/Aetherophas1c/aether-nebula/main/PrivateBrowserManager/requirements.txt
 https://raw.githubusercontent.com/AgiMaulana/ProxyMaxx/main/docs/http2.md
 https://raw.githubusercontent.com/AkatsukiIdolize/AkatsukiIdolize.github.io/main/40ee1ffb580fb8b9fefc2e16ea2811d6.txt
 https://raw.githubusercontent.com/AkatsukiIdolize/AkatsukiIdolize.github.io/main/robots.txt
@@ -177,7 +176,6 @@ https://raw.githubusercontent.com/CrimsonWorks-Inc/agent-vault/main/rust/crates/
 https://raw.githubusercontent.com/CrimsonWorks-Inc/agent-vault/main/rust/crates/av-core/MUTATION-ROUND3-RESULTS.txt
 https://raw.githubusercontent.com/CrimsonWorks-Inc/agent-vault/main/web/test/fixtures/untrusted-bad.jsx.txt
 https://raw.githubusercontent.com/CrimsonWorks-Inc/agent-vault/main/web/test/fixtures/untrusted-ok.jsx.txt
-https://raw.githubusercontent.com/Cyborg23199/service-desk-platform/main/requirements.txt
 https://raw.githubusercontent.com/DataDog/pg-proxy/main/test/regress/baseline/pg14.txt
 https://raw.githubusercontent.com/DataDog/pg-proxy/main/test/regress/baseline/pg15.txt
 https://raw.githubusercontent.com/DataDog/pg-proxy/main/test/regress/baseline/pg16.txt
@@ -327,6 +325,7 @@ https://raw.githubusercontent.com/HSCN809/real-estate-scraper/main/requirements-
 https://raw.githubusercontent.com/HSCN809/real-estate-scraper/main/requirements.txt
 https://raw.githubusercontent.com/HankNovic/ProxyClean/main/SOCKS5.txt
 https://raw.githubusercontent.com/HankNovic/ProxyClean/main/SOCKS5_RAW.txt
+https://raw.githubusercontent.com/HarrisonCN/sigilrail/main/deploy/helm/mcp-gateway/templates/NOTES.txt
 https://raw.githubusercontent.com/Heliopsy/scrim/main/bench/redact-bench/results/crosscheck.txt
 https://raw.githubusercontent.com/Heliopsy/scrim/main/bench/redact-bench/results/env.txt
 https://raw.githubusercontent.com/Heliopsy/scrim/main/bench/redact-bench/results/go-bench-build.txt
@@ -354,11 +353,18 @@ https://raw.githubusercontent.com/Hoplock/control/main/internal/console/dist/lic
 https://raw.githubusercontent.com/Hoplock/control/main/internal/console/dist/licenses/jetbrains-mono-OFL.txt
 https://raw.githubusercontent.com/Hoplock/control/main/ui/public/licenses/inter-OFL.txt
 https://raw.githubusercontent.com/Hoplock/control/main/ui/public/licenses/jetbrains-mono-OFL.txt
+https://raw.githubusercontent.com/HusX99/proxysnare/main/packaging/scoop/proxysnare.json
 https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_all.txt
 https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_http.txt
 https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_socks4.txt
 https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_socks5.txt
 https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_tier2_connect.txt
+https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/http.txt
+https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/https.txt
+https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/ips.txt
+https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/socks4.txt
+https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/socks5.txt
+https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/updated_at.txt
 https://raw.githubusercontent.com/Ian-Lusule/Proxies/main/proxies/all_proxies.txt
 https://raw.githubusercontent.com/Ian-Lusule/Proxies/main/proxies/http.txt
 https://raw.githubusercontent.com/Ian-Lusule/Proxies/main/proxies/socks4.txt
@@ -368,8 +374,6 @@ https://raw.githubusercontent.com/ItzJoker2YT-city/proxy-finder/main/requirement
 https://raw.githubusercontent.com/Ki-mik0/Shrink/main/eval/generation/starter/backend/requirements.txt
 https://raw.githubusercontent.com/Ki-mik0/Shrink/main/eval/requirements-generation.txt
 https://raw.githubusercontent.com/Kurdeus/V2ray-Workflow/main/configs/healthy.txt
-https://raw.githubusercontent.com/LeechVanquish/LeechVanquish.github.io/main/40ee1ffb580fb8b9fefc2e16ea2811d6.txt
-https://raw.githubusercontent.com/LeechVanquish/LeechVanquish.github.io/main/robots.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt
@@ -472,17 +476,9 @@ https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/tr
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/tuic.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/wireguard.txt
-https://raw.githubusercontent.com/NinjaBeeFactory/NinjaBeeFactory.github.io/main/40ee1ffb580fb8b9fefc2e16ea2811d6.txt
-https://raw.githubusercontent.com/NinjaBeeFactory/NinjaBeeFactory.github.io/main/robots.txt
 https://raw.githubusercontent.com/Nisbo/off-proxy-server/main/off-proxy
 https://raw.githubusercontent.com/Nisbo/off-proxy-server/main/requirements-dev.txt
 https://raw.githubusercontent.com/Nisbo/off-proxy-server/main/requirements.txt
-https://raw.githubusercontent.com/PHPCraftdream/tor-socks5/main/vendor/tor-dirmgr/testdata/cert-5696.txt
-https://raw.githubusercontent.com/PHPCraftdream/tor-socks5/main/vendor/tor-dirmgr/testdata/cert-5A23.txt
-https://raw.githubusercontent.com/PHPCraftdream/tor-socks5/main/vendor/tor-dirmgr/testdata/cert-7C47.txt
-https://raw.githubusercontent.com/PHPCraftdream/tor-socks5/main/vendor/tor-dirmgr/testdata/mdconsensus1.txt
-https://raw.githubusercontent.com/PHPCraftdream/tor-socks5/main/vendor/tor-dirmgr/testdata/mdconsensus2.txt
-https://raw.githubusercontent.com/PHPCraftdream/tor-socks5/main/vendor/tor-dirmgr/testdata/microdescs.txt
 https://raw.githubusercontent.com/PHPCraftdream/tor-socks5/main/vendor/tor-dirmgr/testdata/routerdesc1.txt
 https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy/master/luci-app-opera-proxy/root/usr/share/luci/menu.d/luci-app-opera-proxy.json
 https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy/master/luci-app-opera-proxy/root/usr/share/rpcd/acl.d/luci-app-opera-proxy.json
@@ -761,6 +757,7 @@ https://raw.githubusercontent.com/ahpio/ahpd/main/.project/plans/host/20261103-2
 https://raw.githubusercontent.com/ahpio/ahpd/main/.project/plans/host/20261104-1505-a-reader-gets-only-what-they-may/task-01-a-team-key-needs-proxy-call.md
 https://raw.githubusercontent.com/ahpio/ahpd/main/.project/plans/host/65-p1-the-gate-and-the-proxy/task-04-provider-key-refusal-is-proxys-own-error.md
 https://raw.githubusercontent.com/akbarali123A/proxy_scraper/main/https_proxies.txt
+https://raw.githubusercontent.com/akbarali123A/proxy_scraper/main/requirements.txt
 https://raw.githubusercontent.com/akevdev/akev/main/crates/akev-api/src/revoked.txt
 https://raw.githubusercontent.com/akevdev/akev/main/fuzz/seeds/http1_request/absolute.txt
 https://raw.githubusercontent.com/akevdev/akev/main/fuzz/seeds/http1_request/chunked.txt
@@ -952,6 +949,9 @@ https://raw.githubusercontent.com/crocodile-labs/openmoat/main/docs/adr/ADR-027-
 https://raw.githubusercontent.com/crocodile-labs/openmoat/main/docs/adr/ADR-032-mcp-proxy-holds-first-sight.md
 https://raw.githubusercontent.com/crocodile-labs/openmoat/main/docs/adr/ADR-044-standalone-proxy-sessions.md
 https://raw.githubusercontent.com/crocodile-labs/openmoat/main/docs/adr/ADR-062-standalone-proxy-request-rules.md
+https://raw.githubusercontent.com/crocodile-labs/openmoat/main/docs/adr/ADR-150-end-proxy-credential-at-session-end.md
+https://raw.githubusercontent.com/crocodile-labs/openmoat/main/spec/protocol/v1/examples/witness-request.txt
+https://raw.githubusercontent.com/crocodile-labs/openmoat/main/spec/protocol/v1/examples/witness-response.txt
 https://raw.githubusercontent.com/crocodile-labs/openmoat/main/tests/fixtures/sandbox/claude-mixed-plain-http.json
 https://raw.githubusercontent.com/deutschland-schild/schild/main/contracts/vectors/agent-block/valid/030-create-trusted-proxy-attribution.json
 https://raw.githubusercontent.com/deutschland-schild/schild/main/contracts/vectors/body-limits/invalid/025-conn-admit-no-proxy.json
@@ -1130,12 +1130,10 @@ https://raw.githubusercontent.com/hproxy-com/proxy-all-in-one-tool/main/source-c
 https://raw.githubusercontent.com/hproxy-com/proxy-all-in-one-tool/main/source-code/phone-android/store/google-play/listing-full.txt
 https://raw.githubusercontent.com/hproxy-com/proxy-all-in-one-tool/main/source-code/phone-android/store/google-play/listing-short.txt
 https://raw.githubusercontent.com/hproxy-com/proxy-all-in-one-tool/main/source-code/proxy-engine/hproxy-probe/tests/fixtures/proxy-lines.json
-https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/ProxyURL.json
 https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/out-files/http.txt
 https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/out-files/socks4.txt
 https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/out-files/socks5.txt
 https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/raw-files/raw-http.txt
-https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/requirements.txt
 https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/mix.txt
 https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/shadowsocks
 https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/shadowsocks.txt
@@ -1172,6 +1170,7 @@ https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/GB/pro
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/GE/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/HK/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/HN/proxies.txt
+https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/HR/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/HU/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/ID/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/IE/proxies.txt
@@ -1284,6 +1283,7 @@ https://raw.githubusercontent.com/leonlimwf/quietmile/main/public/fonts/OFL-Mona
 https://raw.githubusercontent.com/leonlimwf/quietmile/main/public/fonts/OFL.txt
 https://raw.githubusercontent.com/leshchenko1979/tgproxy/main/docs/proxies-2e2fee0ddc71.txt
 https://raw.githubusercontent.com/leshchenko1979/tgproxy/main/docs/proxies-afe1e95137db.txt
+https://raw.githubusercontent.com/leshchenko1979/tgproxy/main/docs/proxies-e845b699154f.txt
 https://raw.githubusercontent.com/leshchenko1979/tgproxy/main/docs/proxies.txt
 https://raw.githubusercontent.com/liangzhongyi-code/sao-queue-notifier/main/requirements-gui.txt
 https://raw.githubusercontent.com/lidge-jun/opencodex/dev/desktop/ui/fonts/OFL.txt
@@ -1602,6 +1602,8 @@ https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list_raw.txt
 https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/requirements.txt
 https://raw.githubusercontent.com/pimalaya/io-proxy/master/cairn/spec/http-connect.md
 https://raw.githubusercontent.com/pimalaya/io-proxy/master/cairn/spec/socks5.md
+https://raw.githubusercontent.com/piraproxy/tpb-proxy-list-2026/main/LAST_UPDATED.txt
+https://raw.githubusercontent.com/piraproxy/tpb-proxy-list-2026/main/images/1.txt
 https://raw.githubusercontent.com/prathushan/POE/main/frontend/static/robots.txt
 https://raw.githubusercontent.com/proxio-io/proxy-list/main/all.txt
 https://raw.githubusercontent.com/proxio-io/proxy-list/main/http.txt
@@ -1838,6 +1840,8 @@ https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/rob
 https://raw.githubusercontent.com/tgproxypink/telegram-proxy-list/main/mtproto.txt
 https://raw.githubusercontent.com/tgproxypink/telegram-proxy-list/main/proxies.txt
 https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt
+https://raw.githubusercontent.com/thtcsec/soict2026-llm-log-rca/main/data/THANG6_RAR_MOVED.txt
+https://raw.githubusercontent.com/thtcsec/soict2026-llm-log-rca/main/requirements.txt
 https://raw.githubusercontent.com/tokenpak/tokenpak/main/.github/public-promotion-hold.txt
 https://raw.githubusercontent.com/tokenpak/tokenpak/main/docs/assets/demo-sample.txt
 https://raw.githubusercontent.com/tokenpak/tokenpak/main/docs/configuration/proxy-auth.md
@@ -1938,9 +1942,6 @@ https://raw.githubusercontent.com/whiteknightonhorse/APIbase/main/static/robots.
 https://raw.githubusercontent.com/whiteknightonhorse/APIbase/main/static/video/LICENSES.txt
 https://raw.githubusercontent.com/whiteknightonhorse/APIbase/main/tests/fixtures/page-baseline/_all.allow.txt
 https://raw.githubusercontent.com/whiteknightonhorse/APIbase/main/tests/fixtures/page-baseline/about.allow.txt
-https://raw.githubusercontent.com/wisqqud/opencode2api_upgraded/main/internal/gateway/opencode_prompt_v1.txt
-https://raw.githubusercontent.com/wisqqud/opencode2api_upgraded/main/internal/gateway/opencode_prompt_v2.txt
-https://raw.githubusercontent.com/wisqqud/opencode2api_upgraded/main/internal/gateway/opencode_skills_v2.txt
 https://raw.githubusercontent.com/wq-h/proxylist/main/no_proxy.list
 https://raw.githubusercontent.com/wq-h/proxylist/main/proxy.list
 https://raw.githubusercontent.com/wslkit/wslkit/main/docs/proxy.md
@@ -1990,7 +1991,6 @@ https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/co
 https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/ao/data.txt
 https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/ar/data.txt
 https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/at/data.txt
-https://raw.githubusercontent.com/yasirahmed10d12j/MAIL-TRACE/main/requirements.txt
 https://raw.githubusercontent.com/zenrdy-wq/UA-PROXY/main/qa/tui-check.txt
 https://raw.githubusercontent.com/zenrdy-wq/UA-PROXY/main/uaproxy
 https://raw.githubusercontent.com/zloi-user/hideip.me/main/connect.txt
