@@ -27,6 +27,8 @@ https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru
 https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt
 https://raw.githubusercontent.com/4n0nymou3/cloudflare-doh-proxy/main/configs/doh-proxy-browser-front.template.json
 https://raw.githubusercontent.com/4n0nymou3/cloudflare-doh-proxy/main/configs/doh-proxy-fragment.template.json
+https://raw.githubusercontent.com/4q4r/Nord-Checker/main/accounts.txt
+https://raw.githubusercontent.com/4q4r/Nord-Checker/main/proxies.txt
 https://raw.githubusercontent.com/5VNetwork/vx-core/main/third_party_licenses/github.com/klauspost/compress/zstd/internal/xxhash/LICENSE.txt
 https://raw.githubusercontent.com/5VNetwork/vx-core/main/third_party_licenses/github.com/spf13/cobra/LICENSE.txt
 https://raw.githubusercontent.com/5VNetwork/vx-core/main/third_party_licenses/google.golang.org/grpc/NOTICE.txt
@@ -75,14 +77,6 @@ https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks4.txt
 https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt
 https://raw.githubusercontent.com/Aetherophas1c/aether-nebula/main/PrivateBrowserManager/requirements.txt
 https://raw.githubusercontent.com/AgiMaulana/ProxyMaxx/main/docs/http2.md
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/anonymity/elite.txt
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/best.txt
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/countries/ca.txt
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/countries/cn.txt
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/countries/de.txt
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/countries/gb.txt
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/countries/hk.txt
-https://raw.githubusercontent.com/Akshay7273/ProxyMan-free-proxy-list/main/countries/in.txt
 https://raw.githubusercontent.com/AmanoTeam/Kad/master/CMakeLists.txt
 https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt
@@ -184,19 +178,6 @@ https://raw.githubusercontent.com/DataDog/pg-proxy/main/test/regress/baseline/pg
 https://raw.githubusercontent.com/DataDog/pg-proxy/main/test/regress/baseline/pg18.txt
 https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/all_configs.txt
 https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/archive/all_configs_2026-11-22_103112.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_001.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_002.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_003.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_004.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_005.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_006.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_007.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/batches/v2ray/batch_008.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/countries/ae.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/countries/al.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/countries/at.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/countries/au.txt
-https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/countries/bg.txt
 https://raw.githubusercontent.com/DinamoXP/Kamen-SSHFS-Manager/main/requirements.txt
 https://raw.githubusercontent.com/DisasterAWARE/disasteraware-llms-txt/main/cc945f4b2c0b054214e732d190a34397.txt
 https://raw.githubusercontent.com/DisasterAWARE/disasteraware-llms-txt/main/llms-full.txt
@@ -311,6 +292,9 @@ https://raw.githubusercontent.com/Gl1ch5/Lumen-Browser/main/installer/setup_vers
 https://raw.githubusercontent.com/Gl1ch5/Lumen-Browser/main/requirements.txt
 https://raw.githubusercontent.com/HSCN809/real-estate-scraper/main/requirements-api.txt
 https://raw.githubusercontent.com/HSCN809/real-estate-scraper/main/requirements.txt
+https://raw.githubusercontent.com/HankNovic/ProxyClean/main/SOCKS5.txt
+https://raw.githubusercontent.com/HankNovic/ProxyClean/main/SOCKS5_RAW.txt
+https://raw.githubusercontent.com/HankNovic/ProxyClean/main/lists/nodes.txt
 https://raw.githubusercontent.com/HarrisonCN/sigilrail/main/deploy/helm/mcp-gateway/templates/NOTES.txt
 https://raw.githubusercontent.com/Heliopsy/scrim/main/bench/redact-bench/results/crosscheck.txt
 https://raw.githubusercontent.com/Heliopsy/scrim/main/bench/redact-bench/results/env.txt
@@ -669,6 +653,7 @@ https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/cl.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/cn.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/co.txt
+https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/cz.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/de.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/dk.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/eg.txt
@@ -684,6 +669,7 @@ https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/in.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/iq.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/ir.txt
+https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/it.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan/main/requirements-dev.txt
 https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan/main/requirements.txt
 https://raw.githubusercontent.com/TruFoox/HoneyWasp/master/ToAdd.txt
@@ -714,6 +700,7 @@ https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_s
 https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_transparent.txt
 https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks4_all.txt
 https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks5_all.txt
+https://raw.githubusercontent.com/Vinstroom/hollow-crawler/main/docs/___proxy-rotation.md
 https://raw.githubusercontent.com/WPPlugins/noproxy/main/readme.txt
 https://raw.githubusercontent.com/WPPlugins/noproxy/main/trunk/readme.txt
 https://raw.githubusercontent.com/WPPlugins/noproxy/main/trunk/version.txt
@@ -909,6 +896,16 @@ https://raw.githubusercontent.com/cmahmud/proxies/main/archive/2026-08-18/124821
 https://raw.githubusercontent.com/cmahmud/proxies/main/archive/2026-08-18/134847-alive.txt
 https://raw.githubusercontent.com/cmahmud/proxies/main/archive/2026-08-18/134847-gold.txt
 https://raw.githubusercontent.com/cmahmud/proxies/main/archive/2026-08-18/144907-alive.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/linux/CMakeLists.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/linux/flutter/CMakeLists.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/linux/runner/CMakeLists.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/plugins/dynamic_color/linux/CMakeLists.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/plugins/dynamic_color/windows/CMakeLists.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/site/assets/fonts/OFL.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/test/lint/mitm_fixture_hosts.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/windows/CMakeLists.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/windows/flutter/CMakeLists.txt
+https://raw.githubusercontent.com/concord-net/FlClash/main/windows/runner/CMakeLists.txt
 https://raw.githubusercontent.com/corvus-gateway/corvus/main/website/en/proxy/proxy-hosts.md
 https://raw.githubusercontent.com/corvus-gateway/corvus/main/website/ko/proxy/proxy-hosts.md
 https://raw.githubusercontent.com/corvus-gateway/corvus/main/website/landing/root/robots.txt
@@ -991,6 +988,8 @@ https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/
 https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/country/BW/phttp_BW_checked.txt
 https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/country/CA/http_CA_checked.txt
 https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/country/CA/phttp_CA_checked.txt
+https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/country/CH/http_CH_checked.txt
+https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/country/CH/phttp_CH_checked.txt
 https://raw.githubusercontent.com/estr0gen/mullvad-socks5-txt/main/countries/al.txt
 https://raw.githubusercontent.com/estr0gen/mullvad-socks5-txt/main/countries/al_no_prefix.txt
 https://raw.githubusercontent.com/estr0gen/mullvad-socks5-txt/main/countries/ar.txt
@@ -1096,11 +1095,6 @@ https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/BD.
 https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/BE.txt
 https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/BF.txt
 https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/BG.txt
-https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/mix.txt
-https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/shadowsocks
-https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/shadowsocks.txt
-https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/trojan.txt
-https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/vless.txt
 https://raw.githubusercontent.com/iddono13/proxy-list/main/http.txt
 https://raw.githubusercontent.com/iddono13/proxy-list/main/proxies.txt
 https://raw.githubusercontent.com/intell009/proxy_list/main/0-СКРИПТ-СЁРЧ.txt
@@ -1145,6 +1139,7 @@ https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/IQ/pro
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/IT/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/JP/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/KE/proxies.txt
+https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/KG/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/KH/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/KR/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/KZ/proxies.txt
@@ -1156,6 +1151,7 @@ https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/NG/pro
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/NL/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/NP/proxies.txt
 https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/PK/proxies.txt
+https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/RU/proxies.txt
 https://raw.githubusercontent.com/irwansetiawan/perchd/main/test/fixtures/worktree-list.txt
 https://raw.githubusercontent.com/ispolkom/node/main/deploy/site/yandi.su/assets/fonts/LiberationSans-LICENSE.txt
 https://raw.githubusercontent.com/ispolkom/node/main/deploy/site/yandi.su/robots.txt
@@ -1249,6 +1245,7 @@ https://raw.githubusercontent.com/leshchenko1979/tgproxy/main/docs/proxies-afe1e
 https://raw.githubusercontent.com/leshchenko1979/tgproxy/main/docs/proxies-e845b699154f.txt
 https://raw.githubusercontent.com/leshchenko1979/tgproxy/main/docs/proxies.txt
 https://raw.githubusercontent.com/liangzhongyi-code/sao-queue-notifier/main/requirements-gui.txt
+https://raw.githubusercontent.com/libxengine/XEngine_ProxyServer/develop/XEngine_Release/XEngine_Config/XEngine_ProxyConfig.json
 https://raw.githubusercontent.com/lidge-jun/opencodex/dev/desktop/ui/fonts/OFL.txt
 https://raw.githubusercontent.com/lidge-jun/opencodex/dev/devlog/_chase/20_cli-proxy-api.md
 https://raw.githubusercontent.com/lidge-jun/opencodex/dev/devlog/_fin/140_remaining-provider-ports/11_phase1_vertex-http-hardening.md
@@ -1456,6 +1453,7 @@ https://raw.githubusercontent.com/n1kopoll/mihomo-parser/main/sub10_clean.txt
 https://raw.githubusercontent.com/n1kopoll/mihomo-parser/main/sub11_clean.txt
 https://raw.githubusercontent.com/n1kopoll/mihomo-parser/main/sub4_clean.txt
 https://raw.githubusercontent.com/n1kopoll/mihomo-parser/main/wsni_clean.txt
+https://raw.githubusercontent.com/nbox/ProxyList/main/proxyList.txt
 https://raw.githubusercontent.com/neilzxu/active-mt-public/main/python/simulations/requirements.txt
 https://raw.githubusercontent.com/neplextech/oppa/main/apps/www/public/previews/LICENSE.font.txt
 https://raw.githubusercontent.com/neplextech/oppa/main/apps/www/public/robots.txt
@@ -1933,6 +1931,8 @@ https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Coun
 https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AT/https.txt
 https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AT/socks4.txt
 https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AT/socks5.txt
+https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AU/http.txt
+https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AU/https.txt
 https://raw.githubusercontent.com/vut08905/proxy-sub/main/sub.txt
 https://raw.githubusercontent.com/warp-tech/warpgate/main/helm/warpgate/templates/NOTES.txt
 https://raw.githubusercontent.com/warp-tech/warpgate/main/oasdiff-severity.txt
