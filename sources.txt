@@ -718,6 +718,7 @@ https://raw.githubusercontent.com/Wikid82/Charon/main/backend/internal/api/handl
 https://raw.githubusercontent.com/Xanonymous-GitHub/openai-oauth-proxy/main/docs/superpowers/plans/2026-07-11-codex-oauth-proxy.md
 https://raw.githubusercontent.com/Xanonymous-GitHub/openai-oauth-proxy/main/docs/superpowers/specs/2026-07-11-codex-oauth-proxy-design.md
 https://raw.githubusercontent.com/YellowDucky123/HTTP-proxy/main/ass/proxy
+https://raw.githubusercontent.com/ZReich/localdyno/main/docs/llms.txt
 https://raw.githubusercontent.com/ZloyRadetski/skipi-box/main/.trail/learnings/2026-11-28-naiveproxy-runs-as-a-native-xray-radetski.md
 https://raw.githubusercontent.com/abusaeeidx/TazaProxy-Troxy/main/last_report.txt
 https://raw.githubusercontent.com/abusaeeidx/TazaProxy-Troxy/main/status.txt
@@ -797,6 +798,7 @@ https://raw.githubusercontent.com/anutmagang/Free-HighQuality-Proxy-Socks/main/r
 https://raw.githubusercontent.com/anutmagang/Free-HighQuality-Proxy-Socks/main/results/countries/BE.txt
 https://raw.githubusercontent.com/anutmagang/Free-HighQuality-Proxy-Socks/main/results/countries/BG.txt
 https://raw.githubusercontent.com/anutmagang/Free-HighQuality-Proxy-Socks/main/results/countries/BJ.txt
+https://raw.githubusercontent.com/aparouz3/hamsafar/main/desktop/wintun/LICENSE.txt
 https://raw.githubusercontent.com/apify/crawlee-python/master/src/crawlee/project_template/{{cookiecutter.project_name}}/requirements.txt
 https://raw.githubusercontent.com/apify/crawlee-python/master/website/static/robots.txt
 https://raw.githubusercontent.com/apify/crawlee/master/docs/guides/docker_browser_js.txt
@@ -1051,6 +1053,8 @@ https://raw.githubusercontent.com/fly-go-run/AppRoute/main/TransparentProxy/Rule
 https://raw.githubusercontent.com/fly-go-run/AppRoute/main/TransparentProxy/RuleSets/geosite-netflix.txt
 https://raw.githubusercontent.com/fly-go-run/AppRoute/main/TransparentProxy/RuleSets/geosite-private.txt
 https://raw.githubusercontent.com/fly-go-run/AppRoute/main/TransparentProxy/RuleSets/geosite-spotify.txt
+https://raw.githubusercontent.com/furyteamtop/fury-antidetect-browser/main/agent/vendor/smoltcp/LICENSE-0BSD.txt
+https://raw.githubusercontent.com/furyteamtop/fury-antidetect-browser/main/docs/05-proxy-networking.md
 https://raw.githubusercontent.com/hesam-init/docker-vpn-socks/main/configs/FoxyProxy.json
 https://raw.githubusercontent.com/hisigma/proxy-generator/main/aprovados.txt
 https://raw.githubusercontent.com/hisigma/proxy-generator/main/requirements.txt
@@ -1208,6 +1212,12 @@ https://raw.githubusercontent.com/joy-deploy/free-proxy-list/main/data/2025-03/3
 https://raw.githubusercontent.com/jupf/opencode-sandbox/main/fetch/requirements.txt
 https://raw.githubusercontent.com/jupf/opencode-sandbox/main/proxy/allowlist.d/00-base.txt
 https://raw.githubusercontent.com/jupf/opencode-sandbox/main/proxy/allowlist.d/50-docs.txt
+https://raw.githubusercontent.com/katbyte/levelsense-interceptor/main/vendor/github.com/beorn7/perks/quantile/exampledata.txt
+https://raw.githubusercontent.com/katbyte/levelsense-interceptor/main/vendor/github.com/cespare/xxhash/v2/LICENSE.txt
+https://raw.githubusercontent.com/katbyte/levelsense-interceptor/main/vendor/github.com/munnerz/goautoneg/README.txt
+https://raw.githubusercontent.com/katbyte/levelsense-interceptor/main/vendor/github.com/spf13/afero/LICENSE.txt
+https://raw.githubusercontent.com/katbyte/levelsense-interceptor/main/vendor/github.com/spf13/cobra/LICENSE.txt
+https://raw.githubusercontent.com/katbyte/levelsense-interceptor/main/vendor/modules.txt
 https://raw.githubusercontent.com/kiacoder/blackout-kit-mobile/main/android/app/src/main/cpp/CMakeLists.txt
 https://raw.githubusercontent.com/kiacoder/blackout-kit-mobile/main/assets/licenses/native_tunnel_licenses.txt
 https://raw.githubusercontent.com/kiacoder/blackout-kit-mobile/main/docs/ANDROID_API_CHECK_RESULTS.txt
@@ -1411,6 +1421,7 @@ https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/
 https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/de.txt
 https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/dk.txt
 https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/es.txt
+https://raw.githubusercontent.com/minuk-dev/opentelemetry-querier/main/acceptor/prometheusacceptor/testdata/awesome_prometheus_alerts_queries.txt
 https://raw.githubusercontent.com/misecx/mazetrix/main/internal/dashboard/assets/fonts/OFL.txt
 https://raw.githubusercontent.com/mmpx12/proxy-list/master/README.txt
 https://raw.githubusercontent.com/mmpx12/proxy-list/master/http.txt
@@ -1486,22 +1497,6 @@ https://raw.githubusercontent.com/netafrcloud/ProxyList/main/active_proxies/CA.t
 https://raw.githubusercontent.com/netafrcloud/ProxyList/main/active_proxies/CH.txt
 https://raw.githubusercontent.com/netafrcloud/ProxyList/main/active_proxies/CL.txt
 https://raw.githubusercontent.com/netafrcloud/ProxyList/main/active_proxies/CN.txt
-https://raw.githubusercontent.com/netchx/netch/main/Netch/NOTICE.txt
-https://raw.githubusercontent.com/netchx/netch/main/Netch/NativeMethods.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Battlenet.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Bypass%20LAN%20and%20China.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Bypass%20LAN%20and%20Vivox.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Bypass%20LAN.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Discord%20(with%20Steam%20Apps).txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Discord.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/EA%20Desktop%20Games%20(with%20EA%20Desktop).txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/EA%20Desktop%20Games.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/EA%20Desktop.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Game/Cube%202%20Sauerbraten.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Game/CyberDuck.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Game/DLsite%20PlayDRM.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Game/EVE%20Online.txt
-https://raw.githubusercontent.com/netchx/netch/main/Storage/mode/Game/Escape%20From%20Tarkov.txt
 https://raw.githubusercontent.com/netchx/netch/v2/NOTICE.txt
 https://raw.githubusercontent.com/netchx/netch/v2/Netch.App/NativeMethods.txt
 https://raw.githubusercontent.com/netchx/netch/v2/Netch.Core/NativeMethods.txt
@@ -1770,6 +1765,7 @@ https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/AT
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/AU.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/AZ.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/BD.txt
+https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/BE.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/BG.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/BR.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/BW.txt
@@ -1783,6 +1779,7 @@ https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/CN
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/CO.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/CR.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/CW.txt
+https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/CZ.txt
 https://raw.githubusercontent.com/soyelmismo/openproxy/master/contrib/laya-server/requirements.txt
 https://raw.githubusercontent.com/soyelmismo/openproxy/master/crates/openproxy-pipeline/tests/fixtures/real_dsml_content.txt
 https://raw.githubusercontent.com/soyelmismo/openproxy/master/crates/openproxy-server/web/src/static/fonts/Ubuntu-LICENCE.txt
@@ -1833,6 +1830,8 @@ https://raw.githubusercontent.com/tgmtproxy/mtproxy/main/robots.txt
 https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/40ee1ffb580fb8b9fefc2e16ea2811d6.txt
 https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/proxies.txt
 https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/robots.txt
+https://raw.githubusercontent.com/tgproxypink/telegram-proxy-list/main/mtproto.txt
+https://raw.githubusercontent.com/tgproxypink/telegram-proxy-list/main/proxies.txt
 https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt
 https://raw.githubusercontent.com/thtcsec/soict2026-llm-log-rca/main/data/THANG6_RAR_MOVED.txt
 https://raw.githubusercontent.com/thtcsec/soict2026-llm-log-rca/main/requirements.txt
@@ -1998,3 +1997,4 @@ https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt
 https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt
 https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt
 https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt
+https://raw.githubusercontent.com/zxibizz/proxy-pool/main/proxy_pool/sources.txt
