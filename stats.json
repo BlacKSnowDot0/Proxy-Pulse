@@ -1,36 +1,36 @@
 {
-  "runs_total": 971,
-  "requests_total": 138351483,
-  "sources_scanned_total": 64526,
-  "files_scanned_total": 375307,
-  "candidates_found_total": 433498080,
-  "proxies_checked_total": 112161253,
-  "validated_total": 754560,
-  "duplicates_removed_total": 289526554,
-  "errors_total": 56061,
-  "last_success_at": "2026-12-15T13:53:12Z",
+  "runs_total": 972,
+  "requests_total": 138495533,
+  "sources_scanned_total": 64585,
+  "files_scanned_total": 375746,
+  "candidates_found_total": 433762943,
+  "proxies_checked_total": 112221283,
+  "validated_total": 755003,
+  "duplicates_removed_total": 289664151,
+  "errors_total": 56063,
+  "last_success_at": "2026-12-16T08:31:15Z",
   "last_run": {
-    "started_at": "2026-12-15T13:48:17Z",
-    "finished_at": "2026-12-15T13:53:12Z",
-    "status": "success",
-    "requests_made": 150369,
-    "sources_scanned": 65,
-    "files_scanned": 403,
-    "candidates_found": 230309,
-    "proxies_checked": 60078,
-    "validated": 260,
-    "duplicates_removed": 105767,
-    "error_count": 0,
+    "started_at": "2026-12-16T08:26:25Z",
+    "finished_at": "2026-12-16T08:31:15Z",
+    "status": "success_with_errors",
+    "requests_made": 144050,
+    "sources_scanned": 59,
+    "files_scanned": 439,
+    "candidates_found": 264863,
+    "proxies_checked": 60030,
+    "validated": 443,
+    "duplicates_removed": 137597,
+    "error_count": 2,
     "source_counts": {
       "gist": 0,
-      "repository": 65
+      "repository": 59
     },
     "output_counts": {
-      "all": 260,
-      "http": 59,
-      "https": 4,
-      "socks4": 179,
-      "socks5": 22
+      "all": 443,
+      "http": 244,
+      "https": 17,
+      "socks4": 169,
+      "socks5": 30
     }
   }
 }
