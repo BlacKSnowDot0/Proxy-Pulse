@@ -1,92 +1,78 @@
 {
-  "generated_at": "2026-12-16T21:03:39Z",
+  "generated_at": "2026-12-18T05:01:03Z",
   "summary": {
     "status": "success",
-    "last_generated": "2026-12-16T21:03:39Z",
-    "last_success_at": "2026-12-16T21:03:39Z",
-    "runs_total": 973,
-    "requests_total": 138641045,
-    "proxies_checked_total": 112281411,
-    "validated_total": 755671,
+    "last_generated": "2026-12-18T05:01:03Z",
+    "last_success_at": "2026-12-18T05:01:03Z",
+    "runs_total": 974,
+    "requests_total": 138757286,
+    "proxies_checked_total": 112341790,
+    "validated_total": 756576,
     "current_output_counts": {
-      "all": 668,
-      "http": 395,
-      "https": 24,
-      "socks4": 174,
-      "socks5": 99
+      "all": 905,
+      "http": 561,
+      "https": 38,
+      "socks4": 176,
+      "socks5": 168
     },
     "current_source_counts": {
       "gist": 0,
-      "repository": 63
+      "repository": 65
     },
     "current_country_counts": {
-      "AE": 2,
+      "AE": 1,
       "AR": 1,
-      "AU": 116,
+      "AT": 2,
+      "AU": 5,
       "BA": 1,
+      "BD": 1,
       "BR": 1,
-      "CA": 22,
+      "CA": 39,
       "CH": 1,
-      "CL": 1,
-      "CM": 9,
+      "CL": 2,
+      "CM": 11,
       "CN": 1,
-      "CO": 2,
-      "DE": 6,
-      "DK": 1,
-      "ES": 2,
+      "CO": 1,
+      "CZ": 3,
+      "DE": 15,
+      "ES": 52,
       "FR": 4,
-      "GB": 6,
-      "HK": 4,
-      "ID": 29,
-      "IN": 59,
+      "GB": 41,
+      "HK": 19,
+      "ID": 5,
+      "IL": 79,
+      "IN": 66,
       "IT": 2,
-      "JP": 33,
-      "KE": 2,
-      "KR": 1,
-      "MX": 55,
-      "NG": 1,
-      "NL": 14,
-      "RU": 4,
-      "SE": 11,
-      "SG": 19,
-      "SN": 3,
-      "TR": 2,
+      "JP": 90,
+      "KE": 1,
+      "KG": 1,
+      "KR": 2,
+      "LV": 2,
+      "LY": 1,
+      "MX": 16,
+      "MY": 1,
+      "NI": 1,
+      "NL": 29,
+      "NP": 1,
+      "PH": 1,
+      "RO": 2,
+      "RU": 10,
+      "SC": 2,
+      "SG": 38,
+      "SN": 2,
       "TW": 1,
-      "UA": 1,
-      "US": 228,
+      "UA": 4,
+      "US": 244,
       "VN": 3,
-      "ZA": 14,
-      "ZW": 6
+      "ZA": 74,
+      "ZW": 26
     },
     "current_anonymity_counts": {
-      "elite": 251,
-      "unknown": 417
+      "elite": 371,
+      "unknown": 534
     }
   },
   "history": [
-    {
-      "finished_at": "2026-10-05T05:21:39Z",
-      "status": "success",
-      "requests_made": 150782,
-      "sources_scanned": 57,
-      "files_scanned": 378,
-      "candidates_found": 350358,
-      "proxies_checked": 60485,
-      "validated": 470,
-      "duplicates_removed": 201980,
-      "error_count": 0,
-      "output_counts": {
-        "all": 470,
-        "http": 103,
-        "https": 36,
-        "socks4": 175,
-        "socks5": 192
-      },
-      "source_counts": {
-        "gist": 0,
-        "repository": 57
-      }
-    },
     {
       "finished_at": "2026-10-05T14:25:25Z",
       "status": "success",
@@ -4202,6 +4188,29 @@
       "source_counts": {
         "gist": 0,
         "repository": 63
+      }
+    },
+    {
+      "finished_at": "2026-12-18T05:01:03Z",
+      "status": "success",
+      "requests_made": 116241,
+      "sources_scanned": 65,
+      "files_scanned": 441,
+      "candidates_found": 312112,
+      "proxies_checked": 60379,
+      "validated": 905,
+      "duplicates_removed": 142575,
+      "error_count": 0,
+      "output_counts": {
+        "all": 905,
+        "http": 561,
+        "https": 38,
+        "socks4": 176,
+        "socks5": 168
+      },
+      "source_counts": {
+        "gist": 0,
+        "repository": 65
       }
     }
   ]
