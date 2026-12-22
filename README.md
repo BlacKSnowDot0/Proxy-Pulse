@@ -13,25 +13,25 @@
 | Metric | Value |
 | --- | ---: |
 | 🚦 Last run status | success_with_errors |
-| 🕒 Last generated | 2026-12-22T00:24:21Z |
-| ✅ Last successful refresh | 2026-12-22T00:24:21Z |
-| 🔁 Total runs | 980 |
-| 🌐 Total outbound requests | 139535071 |
-| 🧪 Total proxies checked | 112704741 |
-| 📡 Total validated proxies | 760474 |
+| 🕒 Last generated | 2026-12-22T13:53:43Z |
+| ✅ Last successful refresh | 2026-12-22T13:53:43Z |
+| 🔁 Total runs | 981 |
+| 🌐 Total outbound requests | 139647748 |
+| 🧪 Total proxies checked | 112765284 |
+| 📡 Total validated proxies | 761065 |
 
 ## 📂 Published Lists
 
 | File | Description | Count |
 | --- | --- | ---: |
-| [http.txt](http.txt) | Validated HTTP proxies | 263 |
-| [https.txt](https.txt) | HTTP proxies with CONNECT tunnel support | 22 |
-| [socks4.txt](socks4.txt) | Validated SOCKS4 proxies | 174 |
-| [socks5.txt](socks5.txt) | Validated SOCKS5 proxies | 53 |
-| [all.txt](all.txt) | Combined scheme-qualified list | 490 |
+| [http.txt](http.txt) | Validated HTTP proxies | 285 |
+| [https.txt](https.txt) | HTTP proxies with CONNECT tunnel support | 4 |
+| [socks4.txt](socks4.txt) | Validated SOCKS4 proxies | 189 |
+| [socks5.txt](socks5.txt) | Validated SOCKS5 proxies | 117 |
+| [all.txt](all.txt) | Combined scheme-qualified list | 591 |
 | [stats.json](stats.json) | Machine-readable run database | 1 |
 | [docs/data/dashboard.json](docs/data/dashboard.json) | Machine-readable dashboard dataset | 1 |
-| [docs/data/proxies.json](docs/data/proxies.json) | Machine-readable validated proxy metadata | 490 |
+| [docs/data/proxies.json](docs/data/proxies.json) | Machine-readable validated proxy metadata | 591 |
 | [sources.txt](sources.txt) | Discovered source file URLs | fresh each run |
 | [data/sources.json](data/sources.json) | Discovered source database | capped at 2000 |
 | [data/known-good.json](data/known-good.json) | Persistent proxy reliability state | rolling |
